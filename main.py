@@ -7,7 +7,7 @@ Pure Python 3 standard library, deterministic, no network.
 
 import os
 
-ENTRY = "Five stars: he comes every day, smells of every dog in the neighborhood, and still has the nerve to leave without giving me a single treat."
+ENTRY = "Five stars: he comes every day, smells of every dog in the neighborhood, and still leaves without giving me a single treat."
 
 
 def main():
